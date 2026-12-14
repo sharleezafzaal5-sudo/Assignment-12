@@ -1,0 +1,5 @@
+What My Data Can Say and Cannot Say
+My predictions were partly correct. I predicted 1,200 rows, 4 columns, and 15 distinct items, but the actual dataset contains 96 rows, 6 columns, and 4 distinct items. However, I correctly predicted 12 distinct dates. The dataset allows me to compare the prices of four food items between two cities over 12 dates. It can help identify price differences and changes over time. However, it cannot explain the prices of all groceries everywhere or compare restaurant meals with home cooking because it does not contain restaurant prices or item categories. The data is also limited to three months and is illustrative teaching data.
+
+Three Sentences: AI Suggestions
+The suggestion to compare restaurant meals with grocery items was tempting, but the dataset does not include restaurant meal prices. The suggestion to analyze average monthly prices over 12 months was also tempting, but the dataset covers only three months. The claim that groceries are becoming expensive everywhere cannot be fully verified because the dataset contains only four items in two cities.
